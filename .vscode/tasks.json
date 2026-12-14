@@ -2,7 +2,7 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Bridge",
+            "label": "Github",
             "type": "shell",
             "command": "powershell.exe",
             "args": ["-Command", "cd 'C:\\Users\\GIANPIER\\Desktop\\Apuntes\\6-IA-Automatizacion'; python saludos.py"],
@@ -21,14 +21,14 @@
                 "isDefault": true
             },
             "icon": {
-                "id": "python",
-                "color": "terminal.ansiYellow"
+                "id": "github",
+                "color": "terminal.ansiWhite"
             },
-            "detail": "Ejecuta el script saludos.py en una terminal nueva",
+            "detail": "Aprobador automático de PR",
             "isBackground": false
         },
         {
-            "label": "Operaciones",
+            "label": "Brige",
             "type": "shell",
             "command": "powershell.exe",
             "args": ["-Command", "cd 'C:\\Users\\GIANPIER\\Desktop\\Apuntes\\6-IA-Automatizacion'; python operaciones.py --numero 7 --limite 10"],
@@ -43,8 +43,8 @@
             },
             "problemMatcher": [],
             "icon": {
-                "id": "python",
-                "color": "terminal.ansiBlue"
+                "id": "terminal-ubuntu",
+                "color": "terminal.ansiGreen"
             },
             "detail": "Ejecuta operaciones.py con argumentos por defecto",
             "isBackground": false
