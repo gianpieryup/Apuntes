@@ -21,7 +21,7 @@
                 "isDefault": true
             },
             "icon": {
-                "id": "github",
+                "id": "github-inverted",
                 "color": "terminal.ansiWhite"
             },
             "detail": "Aprobador automático de PR",
@@ -43,7 +43,7 @@
             },
             "problemMatcher": [],
             "icon": {
-                "id": "terminal-ubuntu",
+                "id": "claude",
                 "color": "terminal.ansiGreen"
             },
             "detail": "Ejecuta operaciones.py con argumentos por defecto",
