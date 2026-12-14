@@ -26,6 +26,28 @@
             },
             "detail": "Ejecuta el script saludos.py en una terminal nueva",
             "isBackground": false
+        },
+        {
+            "label": "Operaciones",
+            "type": "shell",
+            "command": "powershell.exe",
+            "args": ["-Command", "cd 'C:\\Users\\GIANPIER\\Desktop\\Apuntes\\6-IA-Automatizacion'; python operaciones.py --numero 7 --limite 10"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new",
+                "focus": false,
+                "echo": true,
+                "showReuseMessage": false,
+                "clear": false,
+                "close": false
+            },
+            "problemMatcher": [],
+            "icon": {
+                "id": "python",
+                "color": "terminal.ansiBlue"
+            },
+            "detail": "Ejecuta operaciones.py con argumentos por defecto",
+            "isBackground": false
         }
     ]
 }
